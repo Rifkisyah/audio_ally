@@ -1,16 +1,28 @@
-# audio_ally
+# 🎵 Audio Ally
 
-Audio Stream App
+Aplikasi mobile berbasis **Flutter** yang menampilkan daftar musik dan informasi artis menggunakan **MusicBrainz API**.  
+Pengguna dapat mencari lagu berdasarkan nama artis, melihat daftar hasil, serta melakukan penyegaran data dengan ikon refresh.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📱 Fitur Utama
 
-A few resources to get you started if this is your first Flutter project:
+- 🔍 **Pencarian Musik atau Artis** — Cari lagu berdasarkan nama artis (contoh: *Coldplay*).
+- 🧾 **Tampilan Daftar Lagu** — Menampilkan hasil dari [MusicBrainz API](https://musicbrainz.org/doc/MusicBrainz_API).
+- 🔄 **Fitur Refresh** — Tarik ke bawah atau tekan ikon untuk memuat ulang daftar lagu.
+- 🌐 **Dukungan HTTPS** — Menggunakan protokol aman HTTPS untuk pemanggilan API.
+- 🎨 **Antarmuka Responsif & Sederhana** — Dapat digunakan di perangkat Android maupun iOS.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Catatan 
+
+Projek ini masih dalam tahap pengembangan
+
+## ⚙️ API Endpoint
+
+Aplikasi ini menggunakan **MusicBrainz Web Service 2 (WS2)** dengan endpoint berikut:
+
+```bash
+https://musicbrainz.org/ws/2/
+
